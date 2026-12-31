@@ -8,15 +8,15 @@ class Solution {
     // check karo right se left
         while (i < j) {
             // sum calculate 
-            // int sum = numbers[i] + numbers[j];
+            int sum = numbers[i] + numbers[j];
             // compare sum if satisfied then return index
-            if (numbers[i] + numbers[j] == target) {
+            if (sum == target) {
                 return new int[] { i + 1, j + 1 };
 
-            } else if (numbers[i] + numbers[j] > target) {
+            } else if (sum > target) {
                 // ager bada ho do j ko small element per lao
                 j--;
-            } else if(numbers[i] + numbers[j] < target) {
+            } else if(sum < target) {
                 // ager chota he ho i ko badao 
                 i++;
             }
